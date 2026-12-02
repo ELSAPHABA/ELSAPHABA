@@ -15,6 +15,10 @@ AI-DLC를 활용해 AI와 설계 방향 및 구현 방안을 지속적으로 조
 - **Backend & Distributed Systems** — REST API, WebSocket, Pub/Sub, 캐싱, 비동기 메시징
 - **AI Engineering** — LLM·임베딩 기반 검색, MCP, AI Agent 및 Harness 설계
 
+## Certifications
+
+![AWS Certified Solutions Architect – Associate (SAA)](https://img.shields.io/badge/AWS_Certified-Solutions_Architect_--_Associate-FF9900?style=flat-square)
+
 ## Tech Stack
 
 **Languages**
