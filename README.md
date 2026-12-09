@@ -2,18 +2,18 @@
 
 **Cloud & Backend Engineering · Web Scraping · Automation · AI Integration**
 
-반복 작업의 자동화와 안정적인 데이터 수집·처리 시스템 개발에 관심이 있습니다.
-클라우드 인프라의 비용·성능 최적화, 장애 복구, 재현 가능한 배포 환경을 중요하게 생각합니다.
-AI-DLC를 활용해 AI와 설계 방향 및 구현 방안을 지속적으로 조율하고, 개발자가 의사결정과 검증을 주도하는 협업형 개발 방식을 선호합니다.
+- **Automation & Reliable Data Systems** — Interested in automating repetitive tasks and building reliable data collection and processing systems.
+- **Cloud Engineering** — Value cost and performance optimization, failure recovery, and reproducible deployment environments.
+- **AI-DLC** — Prefer a collaborative AI-Driven Development Life Cycle, iteratively reviewing design and implementation choices with AI while retaining developer ownership of decisions and verification.
 
 ## Interests
 
-- **Web Scraping & Data Engineering** — 비동기 수집, 브라우저 자동화, 데이터 파이프라인, 중복 제거 및 체크포인트 기반 재처리
-- **Automation & Self-hosting** — 이벤트 모니터링, 알림 봇, OS 자동화, 컨테이너 기반 서비스 운영
-- **Anti-Detect** — CAPTCHA Bypass, Stealth Browsing, 봇 탐지 회피
-- **Cloud & DevOps** — AWS 아키텍처, IaC, CI/CD, 고가용성, 비용 최적화 및 Graceful Degradation
-- **Backend & Distributed Systems** — REST API, WebSocket, Pub/Sub, 캐싱, 비동기 메시징
-- **AI Engineering** — LLM·임베딩 기반 검색, MCP, AI Agent 및 Harness 설계
+- **Web Scraping & Data Engineering** — Asynchronous data collection, browser automation, data pipelines, deduplication, and checkpoint-based recovery
+- **Automation & Self-hosting** — Event monitoring, notification bots, OS automation, and containerized service operations
+- **Anti-Detect** — CAPTCHA Bypass, Stealth Browsing, Bot Detection Evasion
+- **Cloud & DevOps** — AWS architecture, IaC, CI/CD, high availability, cost optimization, and graceful degradation
+- **Backend & Distributed Systems** — REST API, WebSocket, Pub/Sub, caching, and asynchronous messaging
+- **AI Engineering** — LLM- and embedding-based search, MCP, AI agents, and harness design
 
 ## Certifications
 
@@ -101,18 +101,18 @@ AI-DLC를 활용해 AI와 설계 방향 및 구현 방안을 지속적으로 조
 
 | Project | Overview | Key Technologies |
 | --- | --- | --- |
-| [DocSuri](https://github.com/ELSAPHABA/DocSuri) · Team Project | AI 학술 논문 탐색 플랫폼. 하이브리드 검색, 논문 수집 파이프라인 및 클라우드 인프라 구성 | AWS, CDK, FastAPI, Next.js, OpenSearch, Bedrock |
-| [FMKorea Scraper](https://github.com/ELSAPHABA/FMKorea-Scraper-Scrapling) | 에펨코리아 게시글·댓글 수집, Anti-Detect, CLI·MCP 인터페이스 | Python, [Scrapling](https://github.com/D4Vinci/Scrapling), Polars, Docker, MCP |
-| [DCinside-Scraper](https://github.com/ELSAPHABA/DCinside-Scraper) | 디시인사이드 게시글·댓글 수집, CLI·MCP 인터페이스 | Python, BeautifulSoup, Polars, Docker, MCP |
-| [Daangn Donate Hunter](https://github.com/ELSAPHABA/Daangn_Donate_Hunter) | 당근마켓 나눔 상품 탐색 및 알림 봇 | Python, BeautifulSoup, Telegram, Docker |
-| [NewPost Notification Bot](https://github.com/ELSAPHABA/NewPost_Telegram_Notification_Bot) | 웹 게시글 모니터링 및 알림 자동화. Raspberry Pi 운영 CI/CD | Python, Telegram, Docker, GitHub Actions |
-| [AdGuard Waker](https://github.com/ELSAPHABA/AdGuard-Waker) | Tasker 대용 주기적 AdGuard 활성화 초경량 어플리케이션 | Kotlin, Android SDK, Gradle, GitHub Actions |
+| [DocSuri](https://github.com/ELSAPHABA/DocSuri) · Team Project | AI-powered academic paper discovery platform with hybrid search, paper ingestion pipelines, and cloud infrastructure | AWS, CDK, FastAPI, Next.js, OpenSearch, Bedrock |
+| [FMKorea Scraper](https://github.com/ELSAPHABA/FMKorea-Scraper-Scrapling) | FMKorea post and comment collection, anti-detection techniques, and CLI/MCP interfaces | Python, [Scrapling](https://github.com/D4Vinci/Scrapling), Polars, Docker, MCP |
+| [DCinside-Scraper](https://github.com/ELSAPHABA/DCinside-Scraper) | DCinside post and comment collection with CLI/MCP interfaces | Python, BeautifulSoup, Polars, Docker, MCP |
+| [Daangn Donate Hunter](https://github.com/ELSAPHABA/Daangn_Donate_Hunter) | Bot for discovering free listings on Karrot and sending notifications | Python, BeautifulSoup, Telegram, Docker |
+| [NewPost Notification Bot](https://github.com/ELSAPHABA/NewPost_Telegram_Notification_Bot) | Automated web post monitoring and notifications, with CI/CD for Raspberry Pi deployment | Python, Telegram, Docker, GitHub Actions |
+| [AdGuard Waker](https://github.com/ELSAPHABA/AdGuard-Waker) | Lightweight Tasker alternative for periodically activating AdGuard | Kotlin, Android SDK, Gradle, GitHub Actions |
 
 ## In Progress
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [Auto-Axe](https://github.com/ELSAPHABA/Auto-Axe) | 시장 데이터 수집 및 조건 기반 알고리즘 매매 NH나무증권 퀀트 | 데이터 수집 PoC · 시스템 설계 |
-| [DockVue](https://github.com/ELSAPHABA/DocVue) | 영상 구간별 컨테이너 실습 환경 복원과 AI Harness를 결합한 개발자 교육 플랫폼 | 아키텍처 · 기능 명세 설계 |
+| [Auto-Axe](https://github.com/ELSAPHABA/Auto-Axe) | Market data pipelines and rule-based quantitative trading for NH Namuh Securities | Phase 2 — data ingestion and scheduling validation; sustained-run testing pending (Phase 3 work initiated) |
+| [DockVue](https://github.com/ELSAPHABA/DocVue) | Developer learning platform combining video-linked, reproducible container labs with AI harnesses | Phases 00–04 completed — core APIs, creator/learner UIs, and VOD pipeline; Phase 05 pending, baseline CI revalidation required |
 
 [All repositories](https://github.com/ELSAPHABA?tab=repositories)
