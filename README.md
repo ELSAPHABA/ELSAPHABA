@@ -51,6 +51,8 @@
 ![EC2](https://img.shields.io/badge/EC2-ED7100?style=flat-square)
 ![ECS](https://img.shields.io/badge/ECS-ED7100?style=flat-square)
 ![S3](https://img.shields.io/badge/S3-7AA116?style=flat-square)
+![RDS](https://img.shields.io/badge/RDS-3B48CC?style=flat-square)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-3B48CC?style=flat-square)
 ![SQS](https://img.shields.io/badge/SQS-E7157B?style=flat-square)
 ![Bedrock](https://img.shields.io/badge/Bedrock-01A88D?style=flat-square)
 ![AWS CDK](https://img.shields.io/badge/AWS_CDK-FF9900?style=flat-square)
