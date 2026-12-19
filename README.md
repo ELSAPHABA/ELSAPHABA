@@ -6,15 +6,6 @@
 - **Cloud Engineering** — Value cost and performance optimization, failure recovery, and reproducible deployment environments.
 - **AI-DLC** — Prefer a collaborative AI-Driven Development Life Cycle, iteratively reviewing design and implementation choices with AI while retaining developer ownership of decisions and verification.
 
-## Interests
-
-- **Web Scraping & Data Engineering** — Asynchronous data collection, browser automation, data pipelines, deduplication, and checkpoint-based recovery
-- **Automation & Self-hosting** — Event monitoring, notification bots, OS automation, and containerized service operations
-- **Anti-Detect** — CAPTCHA Bypass, Stealth Browsing, Bot Detection Evasion
-- **Cloud & DevOps** — AWS architecture, IaC, CI/CD, high availability, cost optimization, and graceful degradation
-- **Backend & Distributed Systems** — REST API, WebSocket, Pub/Sub, caching, and asynchronous messaging
-- **AI Engineering** — LLM- and embedding-based search, MCP, AI agents, and harness design
-
 ## Certifications
 
 ![AWS Certified Solutions Architect – Associate (SAA)](https://img.shields.io/badge/AWS_Certified-Solutions_Architect_--_Associate-FF9900?style=flat-square)
@@ -78,6 +69,13 @@
 ![Hyper-V](https://img.shields.io/badge/Hyper--V-0078D4?style=flat-square)
 ![ESXi](https://img.shields.io/badge/ESXi-607078?style=flat-square&logo=vmware&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
+
+## Interests
+
+- **Web Scraping** — Asynchronous data collection, browser automation, and reliable scraping pipelines
+- **Automation** — Event monitoring, notification bots, and OS automation
+- **Anti-Detect** — CAPTCHA bypass, stealth browsing, and bot detection evasion
+- **Self-hosting** — Containerized services, home servers, and self-managed infrastructure
 
 ## Featured Projects
 
