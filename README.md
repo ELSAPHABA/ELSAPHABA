@@ -25,42 +25,19 @@
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-**Backend & Frontend**
+**Frontend & Backend**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-**Cloud & Infrastructure**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![AWS CDK](https://img.shields.io/badge/AWS_CDK-FF9900?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-**AWS Services**
-
-![ECS Fargate](https://img.shields.io/badge/ECS_Fargate-ED7100?style=flat-square)
-![VPC](https://img.shields.io/badge/VPC-8C4FFF?style=flat-square)
-![ALB](https://img.shields.io/badge/ALB-8C4FFF?style=flat-square)
-![Route 53](https://img.shields.io/badge/Route_53-8C4FFF?style=flat-square)
-![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=flat-square)
-![S3](https://img.shields.io/badge/S3-7AA116?style=flat-square)
-![RDS](https://img.shields.io/badge/RDS-3B48CC?style=flat-square)
-![ElastiCache](https://img.shields.io/badge/ElastiCache-3B48CC?style=flat-square)
-![EventBridge](https://img.shields.io/badge/EventBridge-E7157B?style=flat-square)
-![SQS](https://img.shields.io/badge/SQS-E7157B?style=flat-square)
-![Bedrock](https://img.shields.io/badge/Bedrock-01A88D?style=flat-square)
-
-**Database & Search**
+**Database**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -68,15 +45,15 @@
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white)
 
-**Data, Automation & AI**
+**DevOps & Cloud**
 
-![Scrapling](https://img.shields.io/badge/Scrapling-374151?style=flat-square)
-![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-3776AB?style=flat-square)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
-![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white)
-![Telegram Bot API](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
-![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-374151?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![EC2](https://img.shields.io/badge/EC2-ED7100?style=flat-square)
+![ECS](https://img.shields.io/badge/ECS-ED7100?style=flat-square)
+![AWS CDK](https://img.shields.io/badge/AWS_CDK-FF9900?style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **IoT**
 
